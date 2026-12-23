@@ -1,0 +1,9 @@
+# iLoveBingoCards.com — repository guidance
+
+This is a planning-only repository. No production application exists here yet. Start with [the planning register](ai-issues/README.md), [evidence index](ai-issues/EVIDENCE-INDEX.md), and [development-only ad safety](ai-issues/ADSENSE-PRODUCTION-ONLY.md). The single authoritative project tracker and canonical website standards are maintained separately in the project maintainer's private planning system; obtain authorized access to the current text and tracker at each handoff. This public repo does not include private records, private analytics, access information, or unpublished evidence.
+
+- Use the fixed project identity iLoveBingoCards.com. Seek approval for material scope/design decisions and follow the staged research, specification, visual design, architecture, discovery/monetization, and independent handoff process.
+- Product-first: investigate actual bingo card creation, preview, print/export, and organizer workflows. No premature feature commitment or indexable URL family. Original or rights-cleared artwork and templates only; no brand affiliation claims.
+- Plan local browser workflows and privacy by default. No accounts, network storage, paid runtime or remote-game infrastructure without a demonstrated need and explicit approval. Do not claim functionality or performance until verified.
+- Do not implement, create release branches, activate publishing, merge, alter domain/hosting configuration, or push production changes without the applicable authorization. Development agents prepare exact reviewed release candidates before scheduling; scheduled publication is a simple authorized non-force promotion, not a build or QA session.
+- Keep internal evidence, private user data, secrets, unapproved assets, development-only notes and build tools outside deploy artifacts. Test genuine tasks and outputs, including accessible interactions and print/PDF correctness, before release.
