@@ -1,0 +1,9 @@
+# Production-only advertising safety
+
+Status: planning; monetization is not activated or approved. Public production hostname candidates are ilovebingocards.com and www.ilovebingocards.com; verify the exact canonical host and approval before enabling anything. Allowlist empty by default. Do not add actual ad tags or account identifiers if the site is not approved/monetized.
+
+No real ad script, resource hint, preload, consent/ad request, refresh, or slot push in localhost/loopback/LAN, unknown host, development, staging, deploy/branch preview, locally served production build or automated QA (including visits to production). A production-mode compile alone is insufficient; gate actual approved hostname and trusted production context where available. Cover HTML, hydration and navigation; intercept requests before browser navigation in QA, use inert/mock ad responses, verify zero escaped requests and separate production eligibility from serving. No clicks or artificial impressions.
+
+Maintain utility-first responsive reserved ad geometry with safe distance from controls and print/download; hide unsuitable slots and all ads in print output. Ads clearly distinguishable from content; no forced-interaction, overlays or fake navigation. Consent must match actual behavior and policy; use approved provider CMP for applicable advertising consent, no duplicate banner, no private word lists or card data in telemetry. The owner approves production-only configuration separately. If a future authorized release is monetized, make one read-only/passive live setup check in its normal post-deploy smoke/report subject to the existing maximum five per site per week shared across agents; no automated impression generation, repeated reload, or independent live-ad check task.
+
+No ad code is present in this planning repository and no live fill, compliance or approval is asserted. Validate during development.
