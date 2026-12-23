@@ -21,3 +21,5 @@ No stage passes purely because documents exist; keep missing evidence and correc
 
 ## Current development authorization — 2026-12-23
 Owner has authorized Claude to proceed with the bounded core build-to-validate after final exact identity assets. Start from [executable build handoff](CLAUDE-BUILD-HANDOFF.md) at its current pinned revision; it supersedes prior planning-only HOLD for that core only. The original final asset packet is finalized and has verified native/outlined/app checksums; obtain it through authorized maintainer handoff. No public asset binary or private data here. Actual interactive, visual, device, PDF/physical, privacy and performance evidence still needed before readiness. Conditional mixed-image, live caller/checker and 90-ball not authorized by this decision. Claude alone creates dev and independently reviewed release bank refs; no main push, deployment, schedule, hosting or ad activation. Earlier records remain historical evidence, not the controlling scope.
+
+- [Full maturity roadmap](FULL-MATURITY-ROADMAP.md) — finite cumulative weekly candidate plan, conditional scope and exact acceptance; no publication authority.
