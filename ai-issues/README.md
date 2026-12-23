@@ -1,6 +1,6 @@
 # iLoveBingoCards — planning register
 
-Date: 2026-12-23. Status: planning, Stage 1 governance and initial positioning. Stage 2 research is next. No application, approved feature specification, production deployment or scheduled release.
+Date: 2026-12-23. Status: planning, Stage 1 governance and initial positioning complete; Stage 2 market research is partial, with full competitor interaction and output testing pending. No application, approved feature specification, production deployment or scheduled release.
 
 ## Identity and working product hypothesis
 iLoveBingoCards.com is the fixed project identity. Candidate intended users include teachers/classrooms, event and party organizers, and families seeking quick, printable game cards. The visitor's core job is to turn a word/number list, or an appropriate ready-made theme, into usable randomized bingo cards, inspect them, and print or download them. A local, simple interactive generator is a working hypothesis, not yet an approved roadmap. Compare different board sizes, print format/ink usage, call sheets, accessibility, duplicate/sampling rules and mobile use during research. A calling companion and interactive play are separate candidate jobs; prize-based gambling, payments, child profiles, subscriptions or multiplayer hosting are not in current planning scope.
@@ -8,8 +8,8 @@ iLoveBingoCards.com is the fixed project identity. Candidate intended users incl
 ## Staged exit criteria
 | Stage | Status | Exit evidence |
 |---|---|---|
-| S1 Governance and context | Planning baseline | Confirm repository, actual site/project context, requirements and evidence ledger, project tracker, explicit authority. |
-| S2 Market and competitors | NOT STARTED | Dated search/intent evidence, direct observed competitor task/output comparisons, actual user needs, gaps and commercial decision. |
+| S1 Governance and context | PASS — planning baseline | Confirm repository, actual site/project context, requirements and evidence ledger, project tracker, explicit authority. |
+| S2 Market and competitors | PARTIAL — validate first | Dated search/intent evidence, direct observed competitor task/output comparisons, actual user needs, gaps and commercial decision. |
 | S3 Features | HELD | Evidence-linked feature IDs and defined exclusions, dependencies, edge cases and acceptance. |
 | S4 Visual and UX | HELD | Actual desktop/mobile competitor benchmark, audience-fit rationale, realistic light/dark design and logo options for approval. |
 | S5 Architecture | HELD | Source reuse/license and alternatives, real print/output proof, privacy boundaries, performance/error budgets. |
