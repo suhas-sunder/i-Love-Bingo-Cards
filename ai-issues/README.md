@@ -11,7 +11,7 @@ iLoveBingoCards.com is the fixed project identity. Candidate intended users incl
 | S1 Governance and context | PASS — planning baseline | Confirm repository, actual site/project context, requirements and evidence ledger, project tracker, explicit authority. |
 | S2 Market and competitors | PARTIAL — validate first | Dated search/intent evidence, direct observed competitor task/output comparisons, actual user needs, gaps and commercial decision. |
 | S3 Features | PARTIAL — draft; scope held | Evidence-linked feature IDs and defined exclusions, dependencies, edge cases and acceptance. |
-| S4 Visual and UX | HELD | Actual desktop/mobile competitor benchmark, audience-fit rationale, realistic light/dark design and logo options for approval. |
+| S4 Visual and UX | PARTIAL | Bingo Jubilee V2 D palette selected; actual desktop/mobile competitor benchmark, audience-fit rationale, realistic light/dark design and original logo options still due. |
 | S5 Architecture | HELD | Source reuse/license and alternatives, real print/output proof, privacy boundaries, performance/error budgets. |
 | S6 Discovery, ads and release plan | HELD | Exact canonical route register, ad/privacy plan, coherent provisional release slices, evidence tracking and rollback. |
 | S7 Independent review and handoff | HELD | Requirement-level coverage, verified decision record and executable agent handoff; implementation separately authorized. |
