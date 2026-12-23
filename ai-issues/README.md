@@ -17,3 +17,7 @@ iLoveBingoCards.com is the fixed project identity. Candidate intended users incl
 | S7 Independent review and handoff | HELD | Requirement-level coverage, verified decision record and executable agent handoff; implementation separately authorized. |
 
 No stage passes purely because documents exist; keep missing evidence and corrections visible. A private central tracker links this public register; obtain maintainer-authorized access. See [evidence index](EVIDENCE-INDEX.md) and [ad safety](ADSENSE-PRODUCTION-ONLY.md).
+
+
+## Current development authorization — 2026-12-23
+Owner has authorized Claude to proceed with the bounded core build-to-validate after final exact identity assets. Start from [executable build handoff](CLAUDE-BUILD-HANDOFF.md) at its current pinned revision; it supersedes prior planning-only HOLD for that core only. The original final asset packet is finalized and has verified native/outlined/app checksums; obtain it through authorized maintainer handoff. No public asset binary or private data here. Actual interactive, visual, device, PDF/physical, privacy and performance evidence still needed before readiness. Conditional mixed-image, live caller/checker and 90-ball not authorized by this decision. Claude alone creates dev and independently reviewed release bank refs; no main push, deployment, schedule, hosting or ad activation. Earlier records remain historical evidence, not the controlling scope.
