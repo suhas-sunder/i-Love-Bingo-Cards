@@ -1,5 +1,8 @@
 # iLoveBingoCards — planning register
 
+**CURRENT IMPLEMENTATION START — Dec 25 readback.** Claude has owner authorization for bounded Core A W00 only; read [executable handoff](CLAUDE-BUILD-HANDOFF.md) and controlling full [W00–W25 build-to-maturity programme](BUILD-TO-MATURITY.md). Exact selected Sunshine Teal/A3 final identity source is locked; obtain the verified private archive through authorized maintainer access. Earlier planning-only scope restrictions and palette/logo drafts below are historical. Actual app/output/browser/physical validation is pending, extensions require separately approved scope, no deployment/ads/main/scheduling authority.
+
+
 Date: 2026-12-23. Status: planning, Stage 1 governance and initial positioning complete; Stage 2 market research is partial; five basic synthetic-list-to-PDF competitor workflows have now been observed, while the full comparison and regional search validation remain incomplete. A [provisional Stage 3 feature draft](PROVISIONAL-FEATURE-SPEC.md) exists; dependent scope and later stages stay held. No application, approved feature specification, production deployment or scheduled release.
 
 ## Identity and working product hypothesis
